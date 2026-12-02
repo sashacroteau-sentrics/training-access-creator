@@ -1,0 +1,257 @@
+[
+  {
+    "id": "home",
+    "page": "Home",
+    "title": "Find a community group",
+    "role": "team",
+    "steps": [
+      {
+        "title": "Search by name",
+        "text": "On Home, type Juniper in the community name field. Suggestions appear as you type. Select Search groups to see both matches.",
+        "start": 0.0
+      },
+      {
+        "title": "Open the shared guide",
+        "text": "Choose Open guide beside Juniper Grove. The guide opens with the courses currently assigned to this group.",
+        "start": 8.833
+      },
+      {
+        "title": "Look for a newer group",
+        "text": "Go back to Home and search for Juniper Valley. If the saved list has no match, select Check TalentLMS for newer groups.",
+        "start": 15.0
+      }
+    ],
+    "narrated": true,
+    "duration": 24
+  },
+  {
+    "id": "new-guide",
+    "page": "New LMS Guide",
+    "title": "Create or update a guide",
+    "role": "team",
+    "steps": [
+      {
+        "title": "Find the community",
+        "text": "Select New LMS Guide in the workspace. Search for Juniper Valley. After checking the results, select Community Not Listed, Create New Guide.",
+        "start": 0.0
+      },
+      {
+        "title": "Choose a course",
+        "text": "Under Ensure Courses, select Add beside Caregiver Training. Look for Addition requested, then select Review request.",
+        "start": 9.958
+      },
+      {
+        "title": "Confirm guide creation",
+        "text": "Check the community name and the Add, Remove, and Keep lists. Select Confirm Guide Creation once and wait for the confirmation.",
+        "start": 18.708
+      },
+      {
+        "title": "Download the guide",
+        "text": "The shared guide opens with the assigned course. Select Download current guide to save the PDF for the community.",
+        "start": 26.708
+      }
+    ],
+    "narrated": true,
+    "duration": 33
+  },
+  {
+    "id": "repository",
+    "page": "Guide Repository",
+    "title": "Open and download a shared guide",
+    "role": "team",
+    "steps": [
+      {
+        "title": "Find the saved guide",
+        "text": "Select Guide Repository. In Find a community guide, type Juniper. Then open the Juniper Grove guide.",
+        "start": 0.0
+      },
+      {
+        "title": "Check the assignments",
+        "text": "Read the currently assigned courses. Select Refresh assignments to check the group in TalentLMS again.",
+        "start": 7.708
+      },
+      {
+        "title": "Download the handout",
+        "text": "Select Download current guide to save the community handout as a PDF. Return to this same shared guide whenever you need a fresh copy.",
+        "start": 14.042
+      }
+    ],
+    "narrated": true,
+    "duration": 22
+  },
+  {
+    "id": "history",
+    "page": "Request History",
+    "title": "Find a past request",
+    "role": "team",
+    "steps": [
+      {
+        "title": "Find a request",
+        "text": "Select Request History. Type Juniper in Find a request. Use the community name and status to distinguish completed work from an open request.",
+        "start": 0.0
+      },
+      {
+        "title": "Open a completed request",
+        "text": "Select the Juniper Grove row marked Guide ready. The portal opens the saved guide and its course list.",
+        "start": 9.625
+      },
+      {
+        "title": "Resume an open request",
+        "text": "Go back to Request History. Open the unfinished Juniper Crossing request and select Resume request to continue where the earlier work stopped.",
+        "start": 16.208
+      }
+    ],
+    "narrated": true,
+    "duration": 25
+  },
+  {
+    "id": "reports",
+    "page": "Reports",
+    "title": "View and export learner progress",
+    "role": "team",
+    "steps": [
+      {
+        "title": "Open community progress",
+        "text": "Select Reports. Enter Juniper Grove, choose Find community, then select View progress beside the matching group.",
+        "start": 0.0
+      },
+      {
+        "title": "Read learner progress",
+        "text": "Read across each learner’s row to see the course, status, and percentage. In this sample, Alex is sixty percent complete and Casey has finished.",
+        "start": 8.042
+      },
+      {
+        "title": "Export the report",
+        "text": "Select Download CSV for a spreadsheet. For a client handout, select Print / PDF, review the formatted report, and choose Download PDF.",
+        "start": 16.792
+      }
+    ],
+    "narrated": true,
+    "duration": 27
+  },
+  {
+    "id": "user-access",
+    "page": "User access",
+    "title": "Grant workspace access",
+    "role": "manager",
+    "steps": [
+      {
+        "title": "Enter the sign-in email",
+        "text": "On Home, select Management. User access opens first. Enter the sign-in email for the person joining the workspace.",
+        "start": 0.0
+      },
+      {
+        "title": "Grant the role",
+        "text": "As an administrator, choose Team member and select Grant access. Managers use the button labeled Grant team-member access.",
+        "start": 7.792
+      },
+      {
+        "title": "Verify access",
+        "text": "Find the new person under People with access and check their role. To assign a community’s learner reports, an administrator opens Report access.",
+        "start": 16.292
+      }
+    ],
+    "narrated": true,
+    "duration": 25
+  },
+  {
+    "id": "connection",
+    "page": "Connection",
+    "title": "Verify the TalentLMS connection",
+    "role": "admin",
+    "steps": [
+      {
+        "title": "Check the address",
+        "text": "Select Management, then Connection. Select Check API address and read the response. This first check only confirms the address responds.",
+        "start": 0.0
+      },
+      {
+        "title": "Test a key",
+        "text": "After saving the key in TalentLMS, enter the current key in the masked field. Select Test and save key and look for confirmation of access to groups and courses.",
+        "start": 9.25
+      },
+      {
+        "title": "Test the saved connection",
+        "text": "Select Test saved connection. The success message confirms the portal reached TalentLMS with the stored key.",
+        "start": 19.333
+      }
+    ],
+    "narrated": true,
+    "duration": 26
+  },
+  {
+    "id": "product-courses",
+    "page": "Product courses",
+    "title": "Map products to courses",
+    "role": "admin",
+    "steps": [
+      {
+        "title": "Find the course code",
+        "text": "Select Management, then Product courses. Choose Look up live course codes and find the OneSource Inovonics caregiver course.",
+        "start": 0.0
+      },
+      {
+        "title": "Add a mapping",
+        "text": "Add a row under Ensure Courses with the course code and course name. Keep the existing rows because saving replaces the full mapping table.",
+        "start": 8.458
+      },
+      {
+        "title": "Save the course list",
+        "text": "Select Save mappings. Check the saved count to confirm the portal accepted the updated list.",
+        "start": 16.708
+      }
+    ],
+    "narrated": true,
+    "duration": 22
+  },
+  {
+    "id": "guide-import",
+    "page": "Guide import",
+    "title": "Import existing LMS groups",
+    "role": "admin",
+    "steps": [
+      {
+        "title": "Check the last import",
+        "text": "Select Management, then Guide import. Read the last import date before starting a new check.",
+        "start": 0.0
+      },
+      {
+        "title": "Import existing groups",
+        "text": "Select Import all LMS groups. When the check finishes, read how many guides were added and how many existing guides were kept.",
+        "start": 6.292
+      },
+      {
+        "title": "Find the imported guide",
+        "text": "Select Open guide repository. Type Juniper Landing to find the guide for the newly imported sample group.",
+        "start": 14.167
+      }
+    ],
+    "narrated": true,
+    "duration": 21
+  },
+  {
+    "id": "report-access",
+    "page": "Report access",
+    "title": "Assign community report permissions",
+    "role": "admin",
+    "steps": [
+      {
+        "title": "Select the team member",
+        "text": "Select Management, then Report access. Choose the sample coordinator and review their assigned communities.",
+        "start": 0.0
+      },
+      {
+        "title": "Grant a community report",
+        "text": "Under Find a community to assign, type Juniper Grove. Check the full group name, then select Grant report access.",
+        "start": 6.833
+      },
+      {
+        "title": "Verify or remove access",
+        "text": "Juniper Grove now appears under Assigned communities. To withdraw this permission, select Remove access and confirm the group leaves the list.",
+        "start": 14.833
+      }
+    ],
+    "narrated": true,
+    "duration": 23
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE `portal_access` ADD `report_groups` text DEFAULT '{}' NOT NULL;

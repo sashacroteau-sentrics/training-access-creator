@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.env.osx": {
+    "PATH": "${workspaceFolder}/.local-tools/node/bin:${env:PATH}:/usr/local/bin:/opt/homebrew/bin"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install portal dependencies",
+      "type": "process",
+      "command": "npm",
+      "args": [
+        "ci"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Start local portal",
+      "type": "process",
+      "command": "/bin/zsh",
+      "args": [
+        "${workspaceFolder}/Start Local Preview.command"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run portal tests",
+      "type": "process",
+      "command": "npm",
+      "args": [
+        "test"
+      ],
+      "problemMatcher": [],
+      "group": "test"
+    }
+  ],
+  "options": {
+    "env": {
+      "PATH": "${workspaceFolder}/.local-tools/node/bin:${env:PATH}:/usr/local/bin:/opt/homebrew/bin"
+    }
+  }
+}

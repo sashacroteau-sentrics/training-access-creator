@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:02.860
+Select Management, then Connection.
+
+00:00:02.960 --> 00:00:06.190
+Select Check API address and read the
+response.
+
+00:00:06.200 --> 00:00:09.250
+This first check only confirms the
+address responds.
+
+00:00:09.390 --> 00:00:11.780
+After saving the key in TalentLMS,
+
+00:00:11.790 --> 00:00:14.180
+enter the current key in the masked
+field.
+
+00:00:14.190 --> 00:00:17.780
+Select Test and save key and look for
+confirmation of access
+
+00:00:17.790 --> 00:00:19.333
+to groups and courses.
+
+00:00:19.473 --> 00:00:21.663
+Select Test saved connection.
+
+00:00:21.673 --> 00:00:25.143
+The success message confirms the portal
+reached TalentLMS with the
+
+00:00:25.153 --> 00:00:25.953
+stored key.
+

@@ -1,0 +1,55 @@
+PRODUCT HOSTING REQUEST
+Client Training Access Creator | November 30, 2026
+
+Project
+Client Training Access Creator
+
+Author / business contact
+Sasha Croteau
+
+Department
+Learning & Development (proposed business owner). Field Operations and Technical Operations are the internal pilot teams.
+
+Purpose
+Give Sentrics staff one place to find or create a community's LMS access guide, update training assignments for purchased products, and view learner progress. Staff reuse the guide for an existing TalentLMS group and share the resulting PDF with the client. Staff also export progress reports without signing in to TalentLMS to run individual reports.
+
+GitHub repository
+Pending a verified Sentrics repository URL. Please designate a private company repository for the project. Suggested repository name: sentrics-training-access. The source includes GitHub Actions checks for tests and the AWS Lightsail build.
+
+Requested domain
+trainingaccess.sentrics.com (proposed, subject to DNS approval). Client learners continue to use training.sentrics.com.
+
+LLM spec restraints included
+No. The project package has no identified Engineering-approved LLM specification. Please provide the standard or confirm which document satisfies this field. This answer concerns development requirements, including for software built with AI assistance.
+
+REQUESTED CAPABILITIES
+
+Public access for portal content | No
+The proposed sign-in page is reachable over the internet for staff working off VPN. Guides, community records, and reports require an approved staff account. Engineering to confirm the production network policy.
+
+Sentrics user logins | Yes
+Use Microsoft Entra ID single sign-on in the Sentrics tenant for assigned employees with @sentrics.com accounts. Preserve Administrator, Manager, and Team Member roles and the existing community-specific permissions for learner reports. The pilot currently uses portal-issued passwords.
+
+Public or client user logins | No
+Clients receive guides or reports from Sentrics staff. Client learners use TalentLMS for training.
+
+NetSuite access | No
+Salesforce access | No
+OneDrive access | No
+
+Store and serve files or assets | Yes
+Serve the branded PDF template, portal artwork, and prerecorded tutorials with captions. Generate guide PDFs and PDF/CSV progress reports on demand. Keep guide history, course mappings, and access permissions in a backed-up, persistent database.
+
+AI services | No production AI service requested
+The AWS portal generates guides from a PDF template, retrieves progress from TalentLMS, and plays prerecorded tutorials. Tutorial narration was produced in advance.
+
+ADDITIONAL HOSTING REQUIREMENTS
+
+TalentLMS integration
+Allow the server to reach sentrics360training.talentlms.com over HTTPS. It reads groups, courses, assignments, and learner progress. Confirmed guide workflows also create groups, change course assignments, and enroll learners. Store the API credential and encryption key outside GitHub and the browser.
+
+AWS hosting and migration
+Target an AWS Lightsail Linux instance with HTTPS, a Node.js service, and private persistent SQLite storage. Transfer the pilot database separately from the source to preserve guides, revisions, product mappings, roles, and report assignments. Map existing staff access to approved Microsoft identities. Verify existing guide links and set up a redirect or transition for distributed links.
+
+Overnight reconciliation
+Schedule the group check for 3:00 a.m. America/New_York each day. It picks up groups created directly in TalentLMS and adds missing guides to the shared repository.

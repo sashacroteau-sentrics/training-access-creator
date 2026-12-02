@@ -1,0 +1,11 @@
+{$PORTAL_HOSTNAME} {
+    handle /api/portal {
+        reverse_proxy 127.0.0.1:3000 {
+            header_up X-Sentrics-Client-IP {remote_host}
+        }
+    }
+    handle {
+        root * /opt/sentrics-training-access/out/lightsail
+        file_server
+    }
+}
